@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Violencia entre Adolescentes</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial;
+    background: linear-gradient(135deg,#ff758c,#ff7eb3);
+    overflow-x:hidden;
+}
+
+/* HEADER */
+header{
+    background:#c1121f;
+    color:white;
+    padding:40px;
+    text-align:center;
+    animation:fadeIn 2s;
+}
+
+/* SECCIONES */
+section{
+    margin:30px;
+    padding:25px;
+    background:white;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    opacity:0;
+    transform:translateY(50px);
+    transition:all 0.8s;
+}
+
+/* CUANDO APARECE */
+section.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* LISTAS */
+ul{
+    text-align:left;
+    display:inline-block;
+}
+
+/* BOTÓN */
+button{
+    background:#003049;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#780000;
+    transform:scale(1.1);
+}
+
+/* FRASE */
+.frase{
+    font-size:22px;
+    color:#c1121f;
+    font-weight:bold;
+    animation:pulse 2s infinite;
+}
+
+/* VIDEO */
+video{
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* FOOTER */
+footer{
+    background:#222;
+    color:white;
+    padding:20px;
+}
+
+/* ANIMACIONES */
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.05);}
+    100%{transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🚫 Violencia entre Adolescentes</h1>
+    <p>Un problema real que debemos detener</p>
+</header>
+
+<section>
+<h2>Tipos de Violencia</h2>
+<ul>
+<li>Física: golpes, empujones</li>
+<li>Verbal: insultos, amenazas</li>
+<li>Psicológica: control, manipulación</li>
+<li>Ciberacoso: redes sociales</li>
+<li>Acoso escolar</li>
+</ul>
+</section>
+
+<section>
+<h2>Causas</h2>
+<ul>
+<li>Problemas familiares</li>
+<li>Influencia de medios</li>
+<li>Presión social</li>
+<li>Falta de habilidades sociales</li>
+<li>Problemas emocionales</li>
+</ul>
+</section>
+
+<section>
+<h2>Consecuencias</h2>
+<ul>
+<li>Lesiones</li>
+<li>Depresión y ansiedad</li>
+<li>Bajo rendimiento</li>
+<li>Aislamiento</li>
+<li>Riesgo de suicidio</li>
+</ul>
+</section>
+
+<section>
+<h2>Señales de alerta</h2>
+<ul>
+<li>Cambios de actitud</li>
+<li>Miedo constante</li>
+<li>Problemas para dormir</li>
+<li>Aislamiento</li>
+</ul>
+</section>
+
+<section>
+<p class="frase">"El silencio también duele 💔"</p>
+</section>
+
+<section>
+<h2>🎥 Video</h2>
+<video width="320" controls>
+<source src="VID-20260419-WA0002(1).mp4" type="video/mp4">
+</video>
+</section>
+
+<section>
+<h2>¿Qué hacer?</h2>
+<button onclick="mensaje()">Haz clic</button>
+<p id="texto"></p>
+</section>
+
+<section>
+<h2>Prevención</h2>
+<ul>
+<li>Relaciones sanas</li>
+<li>Empatía</li>
+<li>Pedir ayuda</li>
+<li>Actividades positivas</li>
+</ul>
+</section>
+
+<section>
+<h2>Padres y educadores</h2>
+<ul>
+<li>Hablar con jóvenes</li>
+<li>Poner límites</li>
+<li>Fomentar respeto</li>
+<li>Buscar apoyo</li>
+</ul>
+</section>
+
+<footer>
+<p>Campaña escolar | Eco de tus acciones 💛</p>
+</footer>
+
+<script>
+function mensaje(){
+document.getElementById("texto").innerHTML="💛 No estás sola/o. Siempre hay alguien que puede ayudarte.";
+}
+
+/* ANIMACIÓN AL HACER SCROLL */
+let secciones = document.querySelectorAll("section");
+
+window.addEventListener("scroll", ()=>{
+secciones.forEach(sec=>{
+let pos = sec.getBoundingClientRect().top;
+if(pos < window.innerHeight - 100){
+sec.classList.add("visible");
+}
+});
+});
+</script>
+
+</body>
+</html>
